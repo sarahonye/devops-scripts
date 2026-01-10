@@ -16,3 +16,5 @@ sudo systemctl start nginx
 sudo systemctl enable nginx
 
 echo "=== Setup Complete ===" | tee -a $LOG_FILE
+
+echo "Nginx is running on $(hostname)"
